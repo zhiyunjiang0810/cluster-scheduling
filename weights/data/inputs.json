@@ -1,0 +1,107 @@
+{
+  "acme_kalos": {
+    "trace": "acme_kalos",
+    "n": 7961,
+    "cuts": [
+      0,
+      1993,
+      3980,
+      5970,
+      7961
+    ],
+    "sha_bin": "85a64c44bfe0ec32f96476912adac876528d37ca43af252a2a5342a04fe5e693",
+    "sha_tr": "515cf6fc27da9141c07cd2240f7959053510464662bf2ca29b1bc16d7df4add0",
+    "sha_meta": "7c75c075069a9c7189ecdbae31d02b6ce07c59c32aac75b13b1c7f4fa689640c",
+    "sha_trees": "3b92659c907b5f497231e4f358758ebc6d94f517d3dcb34a03d193b1de27ee99"
+  },
+  "acme_seren": {
+    "trace": "acme_seren",
+    "n": 177890,
+    "cuts": [
+      0,
+      44476,
+      88946,
+      133420,
+      177890
+    ],
+    "sha_bin": "dab5a902c54a09ddbe9de9411c638ba05a824b67a75cf81be73a25a8185b58c2",
+    "sha_tr": "b88e93e51b07a2e96dffe950508d2ce37b2a7f1fa8908a7ca8fd81b3d67b5ab4",
+    "sha_meta": "846fef721c4db67cfbc4357864cb7e6d6e5b4e63db04e8d9231786767c8adb60",
+    "sha_trees": "911d1554d8abaa08ed7a2e01f0ba217ac3aaea1a9f1ca4df38ff2f8d22c9b612"
+  },
+  "helios_earth": {
+    "trace": "helios_earth",
+    "n": 170843,
+    "cuts": [
+      0,
+      42710,
+      85421,
+      128132,
+      170843
+    ],
+    "sha_bin": "6ff36397c450b1ade96560ca456a5759565a7c29ee094f140df48305db1aea3a",
+    "sha_tr": "a8f61e7c5fd9d1763b926649a38c6389ed7bd692aacda6d9d58ba5c657767e35",
+    "sha_meta": "7bb45af60049db6ecabacc495f1fc1d75ec38ed36a2bf529cbdf08a98987daa3",
+    "sha_trees": "11638c0e75918d4f8dc43339b2da0d0ee1a6efc131130676fec8b321d189b716"
+  },
+  "helios_saturn": {
+    "trace": "helios_saturn",
+    "n": 279465,
+    "cuts": [
+      0,
+      69866,
+      139732,
+      209598,
+      279465
+    ],
+    "sha_bin": "6b38c6e9435c1b627093284972aab6b90810b1d4ce7b888247d126c579ddcd30",
+    "sha_tr": "77819a8c1e1ad0953892ba0eb40cb1d5d64f5b06512eb662f1900af1187b1bf6",
+    "sha_meta": "debc367c2a661d92cb28d0ae9c78bf35dfb3d077a36e0fb3255a8f592215dc4e",
+    "sha_trees": "acaeb14e0fc04c6ec6cdf24f88c02a7fd7c389f173d8fd95cc5aaff3fbbf4884"
+  },
+  "helios_uranus": {
+    "trace": "helios_uranus",
+    "n": 131535,
+    "cuts": [
+      0,
+      32904,
+      65767,
+      98653,
+      131535
+    ],
+    "sha_bin": "541ec9d5df44a7e263deff6f48412a01e1ac3b363e62380345dd4d9d9389ab5a",
+    "sha_tr": "a9e23b58b90dea1529f73c6f5842dea45a0f719dc51856ff34587b4865099831",
+    "sha_meta": "4fb93e70095eb31ffad46ac6445109e2bff6dd00172739317346528a7c57b1cc",
+    "sha_trees": "8314c7abe1954f76ef604a6b3c93f37323c52e7cadf26a1ff2f71cd7dde0cd84"
+  },
+  "helios_venus": {
+    "trace": "helios_venus",
+    "n": 50086,
+    "cuts": [
+      0,
+      12521,
+      25043,
+      37564,
+      50086
+    ],
+    "sha_bin": "3dc54024b22c4f0d30a90384810bb046ae1ea3cc5059b7be01ef7d9c6cc3f3cc",
+    "sha_tr": "13b929da55e1215edc6e4b2d1516e3df4c21acd3e883345d645b94fac74c3871",
+    "sha_meta": "6e4b1ba57c788e01bdb0e4bfb972d302163974d7de39dfb62ef32b0641cf2a4a",
+    "sha_trees": "b5ec9e46b1f44903cc85d0bc12bf61841b6aec474e54a668509945cf2b0a538c"
+  },
+  "pai": {
+    "trace": "pai",
+    "n": 285962,
+    "cuts": [
+      0,
+      71490,
+      142981,
+      214471,
+      285962
+    ],
+    "sha_bin": "d17ed5ac3457886df08e3d4dc5f7dd27a317f023cf72ff181950c810709f7d4f",
+    "sha_tr": "eada21b6d58e5e80b530ada066b4cc8ce3ea44056d09ed0f83bf6240afd9e884",
+    "sha_meta": "8687ff04b38227dcf91dcacc72ba8bd2e2800a188c268b2b4017e03a8c8d1688",
+    "sha_trees": "bd8e232d20bef1a2f918a4a660c6ec5872b7fb0408650f6e7cabee266994e73a"
+  }
+}

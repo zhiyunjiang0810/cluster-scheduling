@@ -1,0 +1,42 @@
+\documentclass[border=0pt,tikz]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{newtxtext,newtxmath}
+\definecolor{blue}{HTML}{175AA5}
+\definecolor{red}{HTML}{BD3C2B}
+\definecolor{ink}{HTML}{14171D}
+\definecolor{gridcol}{HTML}{BAC0C7}
+\definecolor{eq}{HTML}{565F68}
+\newcommand{\marktwo}[2]{\draw[draw=blue,fill=white,line width=.87bp] (#1,#2) ++(-1.63bp,-1.63bp) rectangle ++(3.26bp,3.26bp);}
+\newcommand{\markthree}[2]{\draw[draw=ink,line width=1.05bp,line cap=round] (#1,#2) ++(-1.8bp,-1.8bp) -- ++(3.6bp,3.6bp) (#1,#2) ++(-1.8bp,1.8bp) -- ++(3.6bp,-3.6bp);}
+\newcommand{\markfour}[2]{\draw[fill=red,draw=white,line width=.4bp] (#1,#2) circle[radius=2.03bp];}
+\newcommand{\tickfont}{\fontsize{8.3}{9}\selectfont}
+\newcommand{\labelfont}{\fontsize{9}{10}\selectfont}
+\begin{document}
+\begin{tikzpicture}[x=24.70bp,y=12.8bp,text=ink,font=\tickfont,every node/.style={inner sep=0pt,outer sep=0pt},
+  linetwo/.style={draw=blue,line width=1.05bp,dash pattern=on 4bp off 1.65bp,line join=round},
+  linethree/.style={draw=ink,line width=1.23bp,line join=round},
+  linefour/.style={draw=red,line width=1.04bp,line join=round},
+  gridline/.style={draw=gridcol,line width=.36bp,dash pattern=on 1.6bp off 1.2bp}]
+\path[use as bounding box] (-1.232,-2.48) rectangle (8.614,11.0);
+\foreach \x in {0,...,8}{
+ \draw[gridline] (\x,-.365)--(\x,10.58);
+ \draw[ink,line width=.44bp] (\x,-.365)--++(0,-2.35bp);
+ \node[anchor=base] at (\x,-1.21) {\the\numexpr\x+1\relax};
+}
+\foreach \y in {0,2,4,6,8,10}{
+ \draw[gridline] (-.239,\y)--(8.42,\y);
+ \draw[ink,line width=.44bp] (-.239,\y)--++(-2.15bp,0);
+ \node[anchor=base east] at (-.425,{\y-.203}) {$\y$};
+}
+\draw[ink,line width=.52bp] (-.239,-.365) rectangle (8.42,10.58);
+\node[rotate=90,font=\labelfont] at (-1.034,5.1){Scenarios with reversals (mean)};
+\node[font=\labelfont] at (4.07,-2.018){Number of grid weights tested, $k$};
+\input{points.tex}
+\draw[gridcol,fill=white,line width=.45bp,rounded corners=1.05bp](-.046,10.18) rectangle (2.186,7.36);
+\foreach \kind/\b/\y in {two/2/9.64,three/3/8.77,four/4/7.90}{
+ \draw[line\kind] (.113,\y)--(.835,\y);
+ \csname mark\kind\endcsname{.474}{\y}
+ \node[anchor=base west] at (.97,{\y-.206}){Block \b};
+}
+\end{tikzpicture}
+\end{document}
